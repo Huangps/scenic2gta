@@ -1,0 +1,2 @@
+scenic examples/driving/badlyParkedCarPullingIn.scenic --2d --simulate --model scenic.simulators.newtonian.driving_model
+scenic .\examples\driving\OAS_Scenarios\oas_scenario_03.scenic --2d --simulate --model scenic.simulators.newtonian.driving_model
